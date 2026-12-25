@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12c056500096c17459f97959bf84c9a1, type: 3}
+  m_Name: bookmark2
+  m_EditorClassIdentifier: 
+  letterTitle: 
+  customBackground: {fileID: 21300000, guid: 2b1591e07fa379346acda36c6f6ea544, type: 3}
+  letterContent: "\n\u9470\u5319\u5F88\u91CD\u8981\uFF0C\u8981\u6536\u597D\uFF0C#%#\u4F46\u6211\u6628\u5929\u627E\u4E0D\u5230\u4ED6\u4E86......\n\n\u6628\u5929\u770B\u7684#%#%\u66F8......\u53EF\u80FD#)*(!#!\u4E0D\u5C0F\u5FC3\u593E\u5728\u4E86\u88E1\u9762?
+    \u73FE\u5728\u5DF2\u7D93\u5F88\u60F3\u7761\u4E86\uFF0C\n\n\u660E\u5929\u518D\u4F86\u627E\u5427...\n\n@($))@*%()_@%(@_)!(%_@)%"
+  pages: []
+  replayCloseSubtitleEachTime: 1
+  closeSubtitleLines:
+  - text: "\u9019\u662F\u4EC0\u9EBC\u4E82\u4E03\u516B\u7CDF\u7684\u6771\u897F......\u592A\u591A\u6A21\u7CCA\u4E0D\u6E05\u7684\u5B57\u4E86\uFF0C\u4F46\u597D\u96AA\u4E0D\u81F3\u65BC\u5169\u773C\u4E00\u9ED1\u3002"
+    duration: 2
+    pauseAfter: 0
+  - text: "\u6240\u4EE5\u5F9E\u73FE\u6709\u7684\u5B57\u9762\u610F\u601D\u4F86\u770B\uFF0C\u9470\u5319\u88AB\u653E\u5728\u4E00\u500B\u96B1\u853D\u7684\u76D2\u5B50\u88E1\uFF0C\u5916\u9762\u9084\u6709\u4E00\u500B\u9396\u6263\u3002......\u9019\u88E1\u61C9\u8A72\u4E0D\u81F3\u65BC\u6709\u751A\u9EBC\u6697\u683C\u4E4B\u985E\u7684\u5427?"
+    duration: 2
+    pauseAfter: 0
+  - text: "\u5BC6\u78BC......\u61C9\u8A72\u5728\u9019\u672C\u66F8\u88E1\u3002\u771F\u76F8\u3001\u662F\u4EC0\u9EBC\u610F\u601D\uFF1F"
+    duration: 2
+    pauseAfter: 0
